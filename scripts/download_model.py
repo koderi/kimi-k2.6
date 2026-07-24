@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 Download AI Model from Hugging Face
 """
@@ -26,5 +26,6 @@ def download_model(model_id, local_dir="./models"):
     print(f"✅ Model downloaded to {local_dir}")
 
 if __name__ == "__main__":
-    model_id = "example-user/my-ai-model-300gb"
+    model_id = "moonshotai/Kimi-K2.6"
     download_model(model_id)
+

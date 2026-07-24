@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 Example inference with the model
 """
@@ -6,7 +6,7 @@ Example inference with the model
 from transformers import AutoModel, AutoTokenizer
 
 def main():
-    model_id = "example-user/my-ai-model-300gb"
+    model_id = "moonshotai/Kimi-K2.6"
     
     print(f"Loading model: {model_id}")
     tokenizer = AutoTokenizer.from_pretrained(model_id)
@@ -27,3 +27,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

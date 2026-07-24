@@ -1,8 +1,8 @@
-﻿# My AI Model (300 GB)
+# Kimi-K2.6 AI Model (300 GB)
 
 ## Model Details
 - **Size**: 300 GB
-- **Source**: [Hugging Face](https://huggingface.co/example-user/my-ai-model-300gb)
+- **Source**: [Hugging Face](https://huggingface.co/moonshotai/Kimi-K2.6)
 - **License**: Apache 2.0
 - **Last Updated**: 2026-07-24
 
@@ -11,12 +11,12 @@
 ### Cara 1: Clone dari Hugging Face (Recommended)
 Untuk download metadata saja (cepat):
 \\\ash
-git clone --depth 1 https://huggingface.co/example-user/my-ai-model-300gb
+git clone --depth 1 https://huggingface.co/moonshotai/Kimi-K2.6
 \\\
 
 Untuk download file lengkap (membutuhkan storage besar):
 \\\ash
-git clone https://huggingface.co/example-user/my-ai-model-300gb
+git clone https://huggingface.co/moonshotai/Kimi-K2.6
 cd my-ai-model-300gb
 git lfs pull
 \\\
@@ -27,13 +27,13 @@ git lfs pull
 pip install huggingface-hub
 
 # Download model
-huggingface-cli download example-user/my-ai-model-300gb --repo-type model
+huggingface-cli download moonshotai/Kimi-K2.6 --repo-type model
 `
 
 ### Cara 3: Download File Tertentu Saja
 `ash
 # Download hanya file .safetensors
-huggingface-cli download example-user/my-ai-model-300gb --include "*.safetensors"
+huggingface-cli download moonshotai/Kimi-K2.6 --include "*.safetensors"
 `
 
 ## Usage
@@ -42,8 +42,8 @@ huggingface-cli download example-user/my-ai-model-300gb --include "*.safetensors
 from transformers import AutoModel, AutoTokenizer
 
 # Load model
-model = AutoModel.from_pretrained("example-user/my-ai-model-300gb")
-tokenizer = AutoTokenizer.from_pretrained("example-user/my-ai-model-300gb")
+model = AutoModel.from_pretrained("moonshotai/Kimi-K2.6")
+tokenizer = AutoTokenizer.from_pretrained("moonshotai/Kimi-K2.6")
 
 # Inference
 inputs = tokenizer("Hello, world!", return_tensors="pt")
@@ -80,5 +80,6 @@ This model is licensed under the Apache 2.0 License.
 
 ## Support
 For issues or questions, please visit:
-- [Model Page](https://huggingface.co/example-user/my-ai-model-300gb)
-- [GitHub Issues](https://github.com/my-github-user/model-ai/issues)
+- [Model Page](https://huggingface.co/moonshotai/Kimi-K2.6)
+- [GitHub Issues](https://github.com/koderi/model-ai/issues)
+
